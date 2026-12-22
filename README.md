@@ -2,6 +2,7 @@
 
 Sourced facts on UK businesses from official registers, for AI agents.
 Free for 100 calls a day, no key. Pay as you go above that: https://provenfeed.com/pricing/
+AI agents can also pay per REST call with [x402](https://www.x402.org/): 0.01 USDC on Base, no key or sign-up.
 
 Look up any of the 5.7 million companies on the Companies House register by number, website or name, and see what
 each register records: company status and filings, CQC care registration and ratings, goods vehicle operator
@@ -65,6 +66,9 @@ https://provenfeed.com/api/v0/dental/summary.json and /api/v0/dental/providers/<
 The same data over plain HTTP: docs at https://provenfeed.com/api/, OpenAPI at
 https://provenfeed.com/api/v1/openapi.json. Rate limit 60 requests a minute per IP. Free for 100 calls a day, no key;
 above that send a key from https://provenfeed.com/pricing/ as `Authorization: Bearer <key>`.
+Or pay per call with x402, no key: past the free limit a data call answers 402 with the terms (`PAYMENT-REQUIRED`
+header for x402 v2, `accepts` in the body for v1); retry with `PAYMENT-SIGNATURE` or `X-PAYMENT`. 0.01 USDC on Base
+(eip155:8453). Payment is verified and settled before data is sent; the receipt is in `PAYMENT-RESPONSE`.
 
 ## Data
 
