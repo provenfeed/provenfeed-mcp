@@ -1,7 +1,7 @@
 # provenfeed MCP server
 
 Sourced facts on UK businesses from official registers, for AI agents.
-Free for 100 calls a day, no key. Pay as you go above that: https://provenfeed.com/pricing/
+Free for 100 calls a day, no key. Ownership chains, groups and history are included on paid calls. Pay as you go above that: https://provenfeed.com/pricing/
 AI agents can also pay per REST call with [x402](https://www.x402.org/): 0.01 USDC on Base, no key or sign-up.
 
 Look up any of the 5.7 million companies on the Companies House register by number, website or name, and see what
